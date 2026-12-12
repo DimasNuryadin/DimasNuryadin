@@ -1,18 +1,17 @@
 <div align="center">
-  <img src="assets/header.svg" width="100%" alt="Dimas Nuryadin — Software Developer" />
+  <img src="assets/header.svg" width="100%" alt="Dimas Nuryadin — AI & Full Stack Engineer" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1769AA?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dimasnuryadin/) [![Email](https://img.shields.io/badge/Email-23466B?style=flat-square&logo=gmail&logoColor=white)](mailto:dimasnuryadinn@gmail.com) [![Instagram](https://img.shields.io/badge/Instagram-23466B?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/dimasnrydn/)
-
+  [![Portfolio](https://img.shields.io/badge/Portfolio-dimasdev.cv-00D9EF?style=flat-square&logo=googlechrome&logoColor=white)](https://dimasdev.cv) [![LinkedIn](https://img.shields.io/badge/LinkedIn-124653?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dimasnuryadin/) [![Email](https://img.shields.io/badge/Email-124653?style=flat-square&logo=gmail&logoColor=white)](mailto:dimasnuryadinn@gmail.com) [![Instagram](https://img.shields.io/badge/Instagram-124653?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/dimasnrydn/)
 </div>
 
 ## 01 / About me
 
-I'm a software developer based in Indonesia, working in frontend development and exploring full-stack engineering. I build and maintain web applications, troubleshoot production issues, and enjoy turning ideas into practical digital products.
+I'm a software developer based in Indonesia with a focus on AI integration and full-stack engineering. I build and maintain web applications, troubleshoot production issues, and explore intelligent systems, real-time architecture, and practical digital products.
 
 ```ts
 const dimas = {
-  focus: ["Frontend engineering", "Full-stack development"],
-  interests: ["Software architecture", "AI integration", "Real-time systems"],
+  focus: ["Full-stack engineering", "AI integration"],
+  interests: ["Software architecture", "Frontend engineering", "Real-time systems"],
   outsideWork: "Fingerstyle guitar",
 };
 ```
@@ -50,20 +49,17 @@ Also exploring: TanStack Query · Zustand · Jotai · OpenAPI · LangGraph · We
 ## 04 / GitHub activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DimasNuryadin&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;title_color=58a6ff" alt="Top languages in public repositories" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DimasNuryadin&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;title_color=00d9ef&amp;bg_color=080d13&amp;text_color=a0b5c5" alt="Top languages in public repositories" />
 </div>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/DimasNuryadin/DimasNuryadin/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/DimasNuryadin/DimasNuryadin/output/github-snake.svg" />
-    <img alt="GitHub contribution snake animation"
-      src="https://raw.githubusercontent.com/DimasNuryadin/DimasNuryadin/output/github-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DimasNuryadin/DimasNuryadin/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DimasNuryadin/DimasNuryadin/output/github-snake.svg" />
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/DimasNuryadin/DimasNuryadin/output/github-snake.svg" />
   </picture>
 </p>
 
 ---
 
-<img src="assets/footer.svg" width="100%" alt="Build with curiosity. Improve with consistency." />
+<a href="https://dimasdev.cv"><img src="assets/footer.svg" width="100%" alt="Explore my portfolio and get in touch at dimasdev.cv" /></a>
