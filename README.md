@@ -1,7 +1,8 @@
 <div align="center">
   <img src="assets/header.svg" width="100%" alt="Dimas Nuryadin — Software Developer" />
 
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-1769AA?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dimasnuryadin/) [![Email](https://img.shields.io/badge/Email-23466B?style=flat-square&logo=gmail&logoColor=white)](mailto:dimasnuryadinn@gmail.com) [![Instagram](https://img.shields.io/badge/Instagram-23466B?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/dimasnrydn/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1769AA?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dimasnuryadin/) [![Email](https://img.shields.io/badge/Email-23466B?style=flat-square&logo=gmail&logoColor=white)](mailto:dimasnuryadinn@gmail.com) [![Instagram](https://img.shields.io/badge/Instagram-23466B?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/dimasnrydn/)
+
 </div>
 
 ## 01 / About me
@@ -52,7 +53,16 @@ Also exploring: TanStack Query · Zustand · Jotai · OpenAPI · LangGraph · We
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DimasNuryadin&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;title_color=58a6ff" alt="Top languages in public repositories" />
 </div>
 
-<!-- SNAKE: After the workflow succeeds, replace this comment with the picture block from SETUP.md. -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/DimasNuryadin/DimasNuryadin/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/DimasNuryadin/DimasNuryadin/output/github-snake.svg" />
+    <img alt="GitHub contribution snake animation"
+      src="https://raw.githubusercontent.com/DimasNuryadin/DimasNuryadin/output/github-snake.svg" />
+  </picture>
+</p>
 
 ---
 
