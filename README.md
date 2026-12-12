@@ -1,33 +1,59 @@
-### Hi there, my name is Dimas Nuryadin 👋
+<div align="center">
+  <img src="assets/header.svg" width="100%" alt="Dimas Nuryadin — Software Developer" />
 
-- 🌱 I’m currently learning MERN Stack
-<!-- **DimasNuryadin/DimasNuryadin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-1769AA?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dimasnuryadin/) [![Email](https://img.shields.io/badge/Email-23466B?style=flat-square&logo=gmail&logoColor=white)](mailto:dimasnuryadinn@gmail.com) [![Instagram](https://img.shields.io/badge/Instagram-23466B?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/dimasnrydn/)
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning MERN Stack
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ... -->
+## 01 / About me
 
+I'm a software developer based in Indonesia, working in frontend development and exploring full-stack engineering. I build and maintain web applications, troubleshoot production issues, and enjoy turning ideas into practical digital products.
 
+```ts
+const dimas = {
+  focus: ["Frontend engineering", "Full-stack development"],
+  interests: ["Software architecture", "AI integration", "Real-time systems"],
+  outsideWork: "Fingerstyle guitar",
+};
+```
 
-## 🌐 Socials:
-[![Email](https://img.shields.io/badge/Email-c71610?logo=Gmail&logoColor=white)](mailto:dimasnuryadinn@gmail.com) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/DimasNrydn/) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/dimasnrydn/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dimasnuryadin/) 
+## 02 / Technologies & tools
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Kotlin](https://img.shields.io/badge/kotlin-%230095D5.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-<!-- ![](https://github-readme-stats.vercel.app/api?username=dimasnuryadin&theme=gotham&hide_border=false&include_all_commits=false&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=dimasnuryadin&theme=gotham&hide_border=false)<br/> -->
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=dimasnuryadin&theme=gotham&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
+**Frontend**
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=radical)
+[![Frontend skills](https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,html,css,sass)](https://skillicons.dev)
+
+**Backend & data**
+
+[![Backend skills](https://skillicons.dev/icons?i=nodejs,express,python,fastapi,php,laravel,postgres,mysql,mongodb,redis)](https://skillicons.dev)
+
+**Engineering tools**
+
+[![Engineering tools](https://skillicons.dev/icons?i=git,github,docker,vscode,postman,figma)](https://skillicons.dev)
+
+Also exploring: TanStack Query · Zustand · Jotai · OpenAPI · LangGraph · WebSocket · IndexedDB.
+
+## 03 / Selected projects
+
+<p align="center">
+  <a href="https://github.com/DimasNuryadin/kanbanify"><img src="assets/kanbanify.svg" width="48%" alt="Kanbanify: Real-time workspace &amp; AI automation" /></a>
+  <a href="https://github.com/DimasNuryadin/Arpegia"><img src="assets/Arpegia.svg" width="48%" alt="Arpegia: AI guitar intelligence &amp; audio analysis" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/DimasNuryadin/lumina-read"><img src="assets/lumina-read.svg" width="48%" alt="LuminaRead: Offline-first PDF &amp; EPUB reader" /></a>
+  <a href="https://github.com/DimasNuryadin/next-boilerplate"><img src="assets/next-boilerplate.svg" width="48%" alt="Next Boilerplate: Type-safe modern web starter kit" /></a>
+</p>
+
+[Explore all repositories →](https://github.com/DimasNuryadin?tab=repositories)
+
+## 04 / GitHub activity
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DimasNuryadin&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;title_color=58a6ff" alt="Top languages in public repositories" />
+</div>
+
+<!-- SNAKE: After the workflow succeeds, replace this comment with the picture block from SETUP.md. -->
 
 ---
-[![](https://visitcount.itsvg.in/api?id=dimasnuryadin&icon=0&color=3)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<img src="assets/footer.svg" width="100%" alt="Build with curiosity. Improve with consistency." />
